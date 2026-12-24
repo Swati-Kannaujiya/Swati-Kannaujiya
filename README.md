@@ -1,4 +1,4 @@
-# Hi there, I'm Swati Kanojia! 👋
+# Hi there, I'm Swati Kannaujiya! 👋
 
 ### Aspiring Data Analyst | Civil Engineering Student | NIT Durgapur
 
